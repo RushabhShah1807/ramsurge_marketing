@@ -1,0 +1,10 @@
+# YouTube Shorts
+
+Coverage is thin: Shorts length and cross-posting (66 R7, R14), long-form YouTube structure (40 R65), search (21), trends (25), analytics (51). Check YouTube Help for anything else (content-researcher).
+
+Topics that apply (rules stay in the topic files):
+- 66 Cross-Posting and Repurposing per Platform (not bundled in this skill; ask content-knowledge)
+- [40 Reel Scriptwriting (short-form, high attention)](../cheatsheets/40-reel-scriptwriting.md)
+- 21 SEO, AEO, GEO, AIO & SXO (Search and AI Visibility) (not bundled in this skill; ask content-knowledge)
+- 25 Trend-Jacking: Spot Trends Early and Ride Them (not bundled in this skill; ask content-knowledge)
+- 51 Reel Analytics and Retention (not bundled in this skill; ask content-knowledge)
