@@ -11,7 +11,7 @@ R5. Keep the safe zones of each platform in mind; the top and bottom bands diffe
 
 ### B. Length
 R6. Sources disagree on the exact limits, so do not plan around a number from a blog. Check the limit in the app for each platform on the day you post.
-R7. YouTube's Shorts help page says Shorts are "up to 3 minutes long" (primary source, checked 2026-12-05). It does not give an aspect ratio, only that vertical uploads can be Shorts. TikTok and LinkedIn figures in third-party guides conflict, and their official help pages did not load. Secondhand reports: TikTok in-app recording up to 10 minutes; uploads 'up to 60 minutes' is disputed, with some reports of 30 minutes; LinkedIn posts up to 15 minutes from desktop and 10 from the mobile app.
+R7. YouTube's Shorts help page says Shorts are "up to 3 minutes long" (primary source, checked 2026-12-05). YouTube Help (primary, checked 2026-12-08): videos with a square or vertical aspect ratio up to three minutes, uploaded on or after 15 October 2024, are classed as Shorts. TikTok and LinkedIn figures in third-party guides conflict, and their official help pages did not load. Secondhand reports: TikTok in-app recording up to 10 minutes; uploads 'up to 60 minutes' is disputed, with some reports of 30 minutes; LinkedIn posts up to 15 minutes from desktop and 10 from the mobile app.
 
 ### C. Watermarks
 R8. Do not repost a video that still carries another platform's watermark. Secondhand guides say watermarked recycled content can get muted or reach-limited; check this on your own account.
@@ -38,3 +38,7 @@ R16. Keep one clean master with no burned-in captions or watermarks: 1080 x 1920
 R17. Burn captions in only on the platform copy, and place them inside that platform's safe zone (topic 01).
 R18. Re-cut the first two seconds for each platform's audience rather than reusing the same hook everywhere.
 R19. Keep a log of which version went where, with its date, so you can compare results (topic 70).
+
+### Shorts music and copyright (YouTube Help, primary, checked 2026-12-08)
+R20. A Short over one minute with any active copyright claim, including a manual claim, is blocked worldwide: it cannot be played, recommended or monetised until the claim is resolved. Shorts under one minute are unchanged. When cross-posting a reel longer than 60 seconds, cut it under 60 seconds or replace claimed music.
+R21. Most songs in the Shorts Audio Library can be used for up to 90 seconds in a three-minute Short; some tracks are limited to 60 or 30 seconds. Royalty-free music from the YouTube Audio Library does not receive a Content ID claim.

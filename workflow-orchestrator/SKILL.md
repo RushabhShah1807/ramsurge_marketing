@@ -13,7 +13,7 @@ Recommended: **Opus, high effort**. Tell the user they can switch to Sonnet (med
 ## Steps
 1. Ask for the goal and what already exists (idea, script, footage).
 2. Lay out the stages (47): idea → script → direction → edit → publish → analysis.
-3. Run each stage with its skill; show the result and wait for the user's yes before the next.
+3. Run each stage with its skill; show the result and wait for the user's yes before the next. If that skill is not installed, do the stage yourself from the bundled cheat sheets, follow that skill's output format as best you can, and tell the user which skill would do it better.
 4. Approval gates: AI disclosure (67), boosting spend (71), anything posted or sent.
 5. After the task, record the outcome (see Memory).
 6. Tell the user when a stage needs a different model (see each skill's model line).

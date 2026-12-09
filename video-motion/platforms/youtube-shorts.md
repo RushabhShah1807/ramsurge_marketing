@@ -1,6 +1,6 @@
 # YouTube Shorts
 
-Coverage is thin: Shorts length and cross-posting (66 R7, R14), long-form YouTube structure (40 R65), search (21), trends (25), analytics (51). Check YouTube Help for anything else (content-researcher).
+Coverage is thin: Shorts length, aspect ratio and cross-posting (66 R7, R14), claimed-music block over one minute and song limits (66 R20, R21), long-form YouTube structure (40 R65), search (21), trends (25), analytics (51). Check YouTube Help for anything else (content-researcher).
 
 Topics that apply (rules stay in the topic files):
 - 66 Cross-Posting and Repurposing per Platform (not bundled in this skill; ask content-knowledge)

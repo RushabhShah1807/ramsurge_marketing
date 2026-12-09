@@ -15,11 +15,12 @@ Recommended: **Opus, high effort**. Tell the user they can switch to Sonnet (med
 2. Follow topic 40's 7-step workflow: raw thought, why it matters, one-line promise, viewer problem and desire, structure by goal, body first, hooks last.
 3. Write 5 hooks with the triple-hook test (topic 17) and an 8-word text hook; recommend one.
 4. Write the script in the topic 40 output format: SPOKEN | ON SCREEN / VISUAL, a visual change every 2 to 3 seconds, one mid re-hook, one CTA (topic 19).
-5. Count words against the word budget for the length; read-aloud check.
-6. Run the pre-record checklist (3P, delete test, one CTA, loops closed) and fix before handing over.
+5. Count words against the topic 40 R73 budget (15s ≈ 35, 30s 65 to 75, 45s 100 to 110, 60s 130 to 150, 90s 200 to 220); R42 (30s ≈ 70 to 85) is the upper limit, not the target. Read-aloud check.
+6. For how-to scripts, write exact taps and menu names only if the user gave them or you checked them in this session; otherwise mark the line [check on your app] and tell the user.
+7. Run the pre-record checklist (3P, delete test, one CTA, loops closed) and fix before handing over.
 
 ## Output
-Topic 40 section G format (PROMISE, GOAL, LENGTH, STRUCTURE, HOOK OPTIONS, table, CAPTION, 3P CHECK). Match the user's language; Hinglish in Roman script unless asked.
+Topic 40 section G format (PROMISE, GOAL, LENGTH, STRUCTURE, HOOK OPTIONS, table, CAPTION, 3P CHECK). List all 5 hooks under HOOK OPTIONS; the template's 3 slots are a minimum, not a limit. Match the user's language; Hinglish in Roman script unless asked.
 
 ## Knowledge bundled with this skill
 - 07 Reel-Making Techniques: [cheat sheet](cheatsheets/07-reel-techniques.md) · [full guide](knowledge/07-reel-techniques.md)
