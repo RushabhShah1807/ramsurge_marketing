@@ -1,0 +1,12 @@
+# Instagram carousels
+
+Slide structure and design (24), caption (26), search (21), cover (54), growth use (23), repurposing (28), how carousels spread (09).
+
+Topics that apply (rules stay in the topic files):
+- 24 Carousels: Format, Design and Strategy (not bundled in this skill; ask content-knowledge)
+- [26 Captions & Copywriting for Reels](../cheatsheets/26-captions-copywriting.md)
+- [21 SEO, AEO, GEO, AIO & SXO (Search and AI Visibility)](../cheatsheets/21-search-ai-visibility.md)
+- [54 Cover, Thumbnail and the Visual Hook](../cheatsheets/54-cover-thumbnail-grid.md)
+- [23 Growth Playbook: 0 → 100K in 90 Days](../cheatsheets/23-growth-playbook-90-days.md)
+- 28 Collabs, PR & Repurposing (not bundled in this skill; ask content-knowledge)
+- [09 Social Media Viral Strategy](../cheatsheets/09-viral-strategy.md)
