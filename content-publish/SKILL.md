@@ -20,6 +20,9 @@ Recommended: **Sonnet, medium effort**. Tell the user to switch to Opus (high) w
 ## Output
 Publish pack: caption, hashtags/keywords, cover text, alt text, checklist ✓/✗, per-platform notes.
 
+## Reel workflow
+For any reel, the user's 10-step workflow and house rules apply: read [REEL-WORKFLOW.md](REEL-WORKFLOW.md) in this folder and do only this skill's step. Stay inside the approved step; wait for the user's yes.
+
 ## Knowledge bundled with this skill
 - 09 Social Media Viral Strategy: [cheat sheet](cheatsheets/09-viral-strategy.md) · [full guide](knowledge/09-viral-strategy.md)
 - 21 SEO, AEO, GEO, AIO & SXO (Search and AI Visibility): [cheat sheet](cheatsheets/21-search-ai-visibility.md) · [full guide](knowledge/21-search-ai-visibility.md)

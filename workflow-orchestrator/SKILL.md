@@ -11,15 +11,19 @@ Plans the stages, hands each stage to the right skill, stops at each approval ga
 Recommended: **Opus, high effort**. Tell the user they can switch to Sonnet (medium) for small edits to a finished output. Say this to the user before starting work that needs a different model, and wait for them to switch.
 
 ## Steps
-1. Ask for the goal and what already exists (idea, script, footage).
-2. Lay out the stages (47): idea → script → direction → edit → publish → analysis.
-3. Run each stage with its skill; show the result and wait for the user's yes before the next. If that skill is not installed, do the stage yourself from the bundled cheat sheets, follow that skill's output format as best you can, and tell the user which skill would do it better.
-4. Approval gates: AI disclosure (67), boosting spend (71), anything posted or sent.
-5. After the task, record the outcome (see Memory).
-6. Tell the user when a stage needs a different model (see each skill's model line).
+1. Read REEL-WORKFLOW.md in this skill folder first. For any reel it is the workflow: Steps 0 to 10, in order, one approval at a time. Do not write a script or build anything before Step 0 and Step 1 are approved.
+2. Ask for the goal and what already exists (idea, script, footage). A topic is optional; if none is given, propose topics (Step 1).
+3. Lay out the stages (47): idea → script → direction → edit → publish → analysis, mapped onto the workflow steps, and show the list to the user.
+4. Run each stage with its skill; show the result and wait for the user's yes before the next. If that skill is not installed, do the stage yourself from the bundled cheat sheets, follow that skill's output format as best you can, and tell the user which skill would do it better.
+5. Approval gates: AI disclosure (67), boosting spend (71), anything posted or sent.
+6. After the task, record the outcome (see Memory).
+7. Tell the user when a stage needs a different model (see each skill's model line).
 
 ## Output
 Stage list with status, then each stage's output in that skill's format.
+
+## The reel workflow
+The full 10-step workflow and the house rules (style confirmation, paper cut and Vox, contrast, folders, avatar, voice, credits) are in [REEL-WORKFLOW.md](REEL-WORKFLOW.md). Every reel follows it. Each step names the skill that does it.
 
 ## Knowledge bundled with this skill
 - 05 Building AI Agents for Social Media: [cheat sheet](cheatsheets/05-ai-agents-social.md) · [full guide](knowledge/05-ai-agents-social.md)
@@ -50,6 +54,7 @@ Stage list with status, then each stage's output in that skill's format.
 - 70 Testing and Experiments: [cheat sheet](cheatsheets/70-testing-experiments.md) · [full guide](knowledge/70-testing-experiments.md)
 - 71 Paid Boosting and Ad Rules: [cheat sheet](cheatsheets/71-paid-boosting-ad-rules.md) · [full guide](knowledge/71-paid-boosting-ad-rules.md)
 - 73 Client Delivery and Reporting (Agency): [cheat sheet](cheatsheets/73-client-delivery-reporting.md) · [full guide](knowledge/73-client-delivery-reporting.md)
+- 77 Animation Styles, Paper Cut and Vox Production: [cheat sheet](cheatsheets/77-animation-styles-papercut-vox.md) · [full guide](knowledge/77-animation-styles-papercut-vox.md)
 
 ## Platform files
 Load only the file for the platform the user is posting to:

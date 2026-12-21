@@ -21,6 +21,9 @@ Recommended: **Opus, high effort**. Tell the user they can switch to Sonnet (med
 ## Output
 Production plan: 1) shot table (# | shot | angle/move | light | sound | text | b-roll | note), 2) shoot-day checklist, 3) edit plan, 4) open questions for the user.
 
+## Reel workflow
+For any reel, the user's 10-step workflow and house rules apply: read [REEL-WORKFLOW.md](REEL-WORKFLOW.md) in this folder and do only this skill's step. Stay inside the approved step; wait for the user's yes.
+
 ## Knowledge bundled with this skill
 - 01 Instagram Reel Framing: [cheat sheet](cheatsheets/01-framing.md) · [full guide](knowledge/01-framing.md)
 - 02 Instagram Reel Tools: [cheat sheet](cheatsheets/02-reel-tools.md) · [full guide](knowledge/02-reel-tools.md)
@@ -71,6 +74,7 @@ Production plan: 1) shot table (# | shot | angle/move | light | sound | text | b
 - 67 AI-Generated Video and Images: Disclosure, Likeness and Ownership: [cheat sheet](cheatsheets/67-ai-generated-media-disclosure-ownership.md) · [full guide](knowledge/67-ai-generated-media-disclosure-ownership.md)
 - 69 Music Rights and Trending Audio: [cheat sheet](cheatsheets/69-music-rights-trending-audio.md) · [full guide](knowledge/69-music-rights-trending-audio.md)
 - 70 Testing and Experiments: [cheat sheet](cheatsheets/70-testing-experiments.md) · [full guide](knowledge/70-testing-experiments.md)
+- 77 Animation Styles, Paper Cut and Vox Production: [cheat sheet](cheatsheets/77-animation-styles-papercut-vox.md) · [full guide](knowledge/77-animation-styles-papercut-vox.md)
 
 ## Platform files
 Load only the file for the platform the user is posting to:

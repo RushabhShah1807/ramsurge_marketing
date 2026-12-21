@@ -19,6 +19,9 @@ Recommended: **Sonnet, medium effort**. Tell the user to switch to Opus (high) w
 ## Output
 Design spec: canvas size, text lines, font/size/colour, layout sketch in words, safe-zone check.
 
+## Reel workflow
+For any reel, the user's 10-step workflow and house rules apply: read [REEL-WORKFLOW.md](REEL-WORKFLOW.md) in this folder and do only this skill's step. Stay inside the approved step; wait for the user's yes.
+
 ## Knowledge bundled with this skill
 - 01 Instagram Reel Framing: [cheat sheet](cheatsheets/01-framing.md) · [full guide](knowledge/01-framing.md)
 - 03 AI Tools (for creators & marketers): [cheat sheet](cheatsheets/03-ai-tools.md) · [full guide](knowledge/03-ai-tools.md)
@@ -39,6 +42,7 @@ Design spec: canvas size, text lines, font/size/colour, layout sketch in words, 
 - 61 Accessibility: Captions, Alt Text and Readable Text: [cheat sheet](cheatsheets/61-accessibility-captions-alt.md) · [full guide](knowledge/61-accessibility-captions-alt.md)
 - 63 Brand Voice and Tone: [cheat sheet](cheatsheets/63-brand-voice.md) · [full guide](knowledge/63-brand-voice.md)
 - 66 Cross-Posting and Repurposing per Platform: [cheat sheet](cheatsheets/66-cross-posting-repurposing-per-platform.md) · [full guide](knowledge/66-cross-posting-repurposing-per-platform.md)
+- 77 Animation Styles, Paper Cut and Vox Production: [cheat sheet](cheatsheets/77-animation-styles-papercut-vox.md) · [full guide](knowledge/77-animation-styles-papercut-vox.md)
 
 ## Platform files
 Load only the file for the platform the user is posting to:

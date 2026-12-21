@@ -20,6 +20,9 @@ Recommended: **Sonnet, medium effort**. Tell the user to switch to Opus (high) w
 ## Output
 Per shot: framing, angle, move, light check, performance note, one common mistake to avoid.
 
+## Reel workflow
+For any reel, the user's 10-step workflow and house rules apply: read [REEL-WORKFLOW.md](REEL-WORKFLOW.md) in this folder and do only this skill's step. Stay inside the approved step; wait for the user's yes.
+
 ## Knowledge bundled with this skill
 - 01 Instagram Reel Framing: [cheat sheet](cheatsheets/01-framing.md) · [full guide](knowledge/01-framing.md)
 - 03 AI Tools (for creators & marketers): [cheat sheet](cheatsheets/03-ai-tools.md) · [full guide](knowledge/03-ai-tools.md)

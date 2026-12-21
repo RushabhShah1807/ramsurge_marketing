@@ -22,6 +22,9 @@ Recommended: **Opus, high effort**. Tell the user they can switch to Sonnet (med
 ## Output
 Topic 40 section G format (PROMISE, GOAL, LENGTH, STRUCTURE, HOOK OPTIONS, table, CAPTION, 3P CHECK). List all 5 hooks under HOOK OPTIONS; the template's 3 slots are a minimum, not a limit. Match the user's language; Hinglish in Roman script unless asked.
 
+## Reel workflow
+For any reel, the user's 10-step workflow and house rules apply: read [REEL-WORKFLOW.md](REEL-WORKFLOW.md) in this folder and do only this skill's step. Stay inside the approved step; wait for the user's yes.
+
 ## Knowledge bundled with this skill
 - 07 Reel-Making Techniques: [cheat sheet](cheatsheets/07-reel-techniques.md) · [full guide](knowledge/07-reel-techniques.md)
 - 08 Marketing Strategy: [cheat sheet](cheatsheets/08-marketing-strategy.md) · [full guide](knowledge/08-marketing-strategy.md)
@@ -70,6 +73,7 @@ Topic 40 section G format (PROMISE, GOAL, LENGTH, STRUCTURE, HOOK OPTIONS, table
 - 69 Music Rights and Trending Audio: [cheat sheet](cheatsheets/69-music-rights-trending-audio.md) · [full guide](knowledge/69-music-rights-trending-audio.md)
 - 70 Testing and Experiments: [cheat sheet](cheatsheets/70-testing-experiments.md) · [full guide](knowledge/70-testing-experiments.md)
 - 74 Selling Your Own Products: [cheat sheet](cheatsheets/74-selling-own-products.md) · [full guide](knowledge/74-selling-own-products.md)
+- 77 Animation Styles, Paper Cut and Vox Production: [cheat sheet](cheatsheets/77-animation-styles-papercut-vox.md) · [full guide](knowledge/77-animation-styles-papercut-vox.md)
 
 ## Platform files
 Load only the file for the platform the user is posting to:

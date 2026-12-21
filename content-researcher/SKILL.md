@@ -108,6 +108,7 @@ Start with [INDEX.md](INDEX.md): one line per topic.
 - 74 Selling Your Own Products: [cheat sheet](cheatsheets/74-selling-own-products.md) · [full guide](knowledge/74-selling-own-products.md)
 - 75 Pricing, Proposals and Contracts (Agency): [cheat sheet](cheatsheets/75-pricing-proposals-contracts.md) · [full guide](knowledge/75-pricing-proposals-contracts.md)
 - 76 Selling in DMs and on Calls: [cheat sheet](cheatsheets/76-dm-call-sales.md) · [full guide](knowledge/76-dm-call-sales.md)
+- 77 Animation Styles, Paper Cut and Vox Production: [cheat sheet](cheatsheets/77-animation-styles-papercut-vox.md) · [full guide](knowledge/77-animation-styles-papercut-vox.md)
 
 ## Platform files
 Load only the file for the platform the user is posting to:
