@@ -76,6 +76,8 @@ Step 5: Storyboard. Make a single PNG image showing all shots with timestamps, m
 Step 6: Prompts.
 - ElevenLabs prompt (always): use my voice that is already created in ElevenLabs. Write the WHOLE script as ONE paragraph, with emotion and pace tags placed inline before each sentence or beat, in square brackets. Example format: [excited] Wait, nobody told you this yet? Okay, stop scrolling, because you're about to thank me later. [sincere] Trust me on this one. Add a short pace note at the top (for example: pace 150 words per minute, pauses marked with [pause]). Ask me for the exact voice name in ElevenLabs if it is not already set.
 - HeyGen prompt (only if avatar was chosen in Step 0): emotion, movement, lighting and framing for each avatar segment, with its timestamps.
+- Two prompt files per reel (decided 23 Dec 2026): `1_MAIN_PROMPT.txt` = the whole voice-over as one take; `2_AVATAR_PROMPT.txt` = only the avatar lines, each padded with one extra sentence before and after for clean cuts, with emotion tags and voice direction.
+- For a batch of reels, finish every script and prompt first; the user records all voice and avatar files in one go.
 Deliver as a PDF. Wait for approval.
 
 Step 7: Build. Ask whether Claude or I will build the video.
@@ -139,3 +141,16 @@ Rules: never spend credits or post anything without my explicit yes. Keep PDFs t
 - **Rendering:** render only when asked. Do not re-render a video the user is still discussing.
 - **Layouts the user asked for on one video** (for example no header, one window at a time) apply to that video only, not as a standing rule.
 - **Privacy:** never print API keys. Do not touch the user's earlier-dated content folders.
+
+## House rules (decided 20 to 29 Dec 2026, from 11 finished reels; details in topic 77 R35 to R57)
+- **Story:** drama and stakes in the first draft: a named person, a concrete loss, a turn. Asked for on 5 of 11 reels.
+- **Cold open:** the user narrates it in their own voice, third person, ending on "Why?". No character TTS voices; ElevenLabs credits are for the user's own voice only.
+- **Avatar shots:** full screen; tags low (y 1200 to 1250 of 1920), never over the face.
+- **Frame:** nothing out of frame; characters in proportion; captions (y 1530) never cover a character; labels stay up long enough to read.
+- **On screen:** no "(example)" labels, no month names, one idea in the first frame. Props realistic and in proportion.
+- **Colour hook:** black and white for the struggle, fast colour burst on Hook 2.
+- **Ending:** never repeat the first frame; end on the CTA card and keep the "See you there." sign-off in every reel.
+- **Local audience:** for Indian businesses, English with Indian context and local details (chai, tempos, shop boards, GST, Tally, UPI, lakh and crore).
+- **Sound effects:** free ones only, fetched at the build step, asking before each download (file name, source, size).
+- **Pre-final checks:** voice offset at 4 points, lip-sync, a transcription of the last 3 seconds for the sign-off, loudness -14 LUFS and -1 dB true peak, labels inside the frame on a contact sheet.
+- **After the reel:** a publish pack, a lead-magnet checklist PDF for the comment keyword, and (when asked) an 8-slide tips carousel at 1080 by 1350 with the reel's real numbers.

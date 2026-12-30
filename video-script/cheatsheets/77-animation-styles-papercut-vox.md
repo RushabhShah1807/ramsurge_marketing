@@ -1,6 +1,6 @@
 # 77 Animation Styles, Paper Cut and Vox Production — cheat sheet
 Summary: Pick one animation style and get the owner's yes before building, offer the liked list first, build paper cut and Vox looks to the skill specs, show every real statistic as a Vox scene with its source, and pass the contrast, hook, caption and folder checks.
-Full guide: knowledge/77-animation-styles-papercut-vox.md (rules R1–R34)
+Full guide: knowledge/77-animation-styles-papercut-vox.md (rules R1–R57)
 
 ## Ground rules
 - Facts marked skill come from the installed animation-style-picker, papercut-explainer and vox skills; house rule = the owner's decision; creator claim = a studied reel's idea, not checked. [R2]
@@ -46,3 +46,32 @@ Full guide: knowledge/77-animation-styles-papercut-vox.md (rules R1–R34)
 
 ## Context only (not rules)
 R1, R3
+
+## Lessons from the first 11 reels (house rule, 19 to 29 Dec 2026)
+- Source: feedback on 11 finished reels (ADMIN, CALLS, FOLLOWUP, CONTENT, REVIEWS, RECEIPTS, SMILE, PAYMENT, QUOTE, STOCK, DOCS) and the fixes before each final. [R35]
+- Drama and stakes: stronger story, higher stakes, a cost or a twist was asked on 5 of 11 reels; first draft has a named person, a concrete loss and a turn. [R36]
+- Cold open in the owner's own voice, third person, ending on "Why?"; no character voices; ElevenLabs credits only for the owner's voice. [R37]
+- Two prompts: 1_MAIN_PROMPT.txt = whole voice-over, one take; 2_AVATAR_PROMPT.txt = avatar lines only, padded with one sentence before and after, with emotion tags and direction. [R38]
+- Batch: all scripts and prompts first, then the owner records all voice and avatar files at once. [R39]
+- About 128 to 135 words = 51 to 59 seconds with 3 avatar appearances. [R40]
+- Avatar full screen; tags low at y 1200 to 1250 of 1920, never over the face. [R41]
+- Nothing out of frame (check long labels like "₹8 lakh crore"); characters in proportion; captions at y 1530 never cover a character. [R42]
+- Labels stay up long enough to read; extend the shot. [R43]
+- No "(example)" labels, no month names, one idea in the first frame (no EMI note). [R44]
+- Realistic, proportional props (a real dental chair). [R45]
+- Black and white for the struggle, fast colour burst on Hook 2. [R46]
+- Never repeat the first frame at the end; end on the CTA; keep "See you there." in every CTA. [R47]
+- Indian businesses: English with Indian context; chai, tempos, shop boards, GST, Tally, UPI, lakh and crore. [R48]
+- Styles that worked: whiteboard (CA documents), isometric godown plus close-ups (stock), WhatsApp chat (quotes), dossier (payments), flat vector (dental). [R49]
+- Free SFX only at the build step; ask before each download with name, source and size. [R50]
+
+## Build and check steps
+- Splice: difflib letter-match, cut in the quietest 40 ms, avatar lag 0.8 s (HeyGen); CTA piece keeps the take to the end. [R51]
+- Pre-final checks: voice offset at 4 points within 15 ms, lip-sync 0 frames, last 3 seconds transcribed for the sign-off, contact sheet for labels in frame. [R52]
+- Audio: two-pass loudness -14 LUFS, -1 dB true peak, AAC 192 kbps. [R53]
+- Render: --gl=angle, concurrency 6, CRF 16 final, scale 2/3 previews. [R54]
+
+## Carousel and checklist
+- 8-slide tips carousel per reel (cover, stake, tips, recap, CTA), 1080 by 1350, real numbers, the comment keyword. [R55]
+- Checks: text 4.5:1, accents 3:1, keyword vs slide width, tip body at least 50 px, recap capitalised, handle on every slide. [R56]
+- Checklist PDFs: one-line titles; no emoji the font cannot draw ("Thank you!"). [R57]

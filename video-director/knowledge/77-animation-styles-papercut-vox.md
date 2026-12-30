@@ -43,3 +43,32 @@ R31. One visual idea per beat; each shot flows into the next by a match cut, mor
 R32. Captions are big and bold, one to three words at a time, synced to the voice; no overlapping text; every shot finished before it is shown.
 R33. Save every file in the dated Content folder: one folder per date, and _1, _2 for several reels that day.
 R34. A layout the owner asked for on one video (for example no header block, or one window at a time) applies to that video only, not as a standing rule.
+
+## 5. Lessons from the first 11 reels (house rule, 19 to 29 Dec 2026)
+R35. Built from the owner's feedback on 11 finished reels (ADMIN, CALLS, FOLLOWUP, CONTENT, REVIEWS, RECEIPTS, SMILE, PAYMENT, QUOTE, STOCK, DOCS) and the fixes made before each final render.
+R36. Stories need drama and stakes: the owner asked for a stronger story with higher stakes, a cost or a twist on 5 of 11 reels. Write the first draft with a named person, a concrete loss and a turn, not a plain explanation.
+R37. Cold open: the owner narrates the first lines in their own voice, in third person, ending on "Why?", for example a barber who gives the best haircut while customers still go next door. No character voices; ElevenLabs credits are for the owner's own voice only.
+R38. Two voice prompts per reel: 1_MAIN_PROMPT.txt holds the whole voice-over as one take; 2_AVATAR_PROMPT.txt holds only the avatar lines, each padded with one extra sentence before and after so the take can be cut cleanly, with emotion tags and voice direction.
+R39. Batch work: for a batch of reels the owner prefers every script and prompt finished first, then records all voice and avatar files in one go and sends them together.
+R40. Length: about 128 to 135 spoken words gave final reels of 51 to 59 seconds with 3 avatar appearances (opening, middle, end).
+R41. Avatar shots are full screen. Tags on avatar shots sit low (y 1200 to 1250 of 1920), never over the face.
+R42. Nothing leaves the frame: check every long label, number and name against the width (for example "₹8 lakh crore" needed a smaller size). Characters stay in proportion and captions (y 1530) never cover a character.
+R43. Every on-screen label stays up long enough to read; extend the shot rather than cut the label early.
+R44. No "(example)" labels on screen, no month names (they date the reel) and only one idea in the first frame (for example no EMI note on the opening shot).
+R45. Props must be realistic and in proportion so they read at a glance, for example a real dental chair with light post, tray and spittoon.
+R46. Colour as a hook: black and white for the struggle, a fast colour burst on Hook 2.
+R47. Ending: never repeat the first frame at the end; end on the CTA card, and keep the "See you there." sign-off in every CTA.
+R48. Local audience: for Indian businesses use English with Indian context and local details (chai, tempos, shop boards, GST, Tally, UPI, rupees in lakh and crore).
+R49. Style picks that worked: whiteboard for CA client documents, isometric godown with close-up cut-ins for stock, a WhatsApp chat screen for rate quotes, a dossier for payment chasing, flat vector for a dental clinic.
+R50. Sound effects: fetch free ones only at the build step, and ask before each download with the file name, source and size.
+
+## 6. Build and check steps that worked (house rule)
+R51. Avatar splice: find each avatar line in the main take by letter-match (difflib ratio), cut in the quietest 40 ms, and measure the avatar lag (0.8 s on HeyGen clips). The CTA piece keeps the take to its end so the sign-off is not cut.
+R52. Before the final render check: voice offset at 4 points (within 15 ms), lip-sync frame match (0 frames), a transcription of the last 3 seconds that confirms the sign-off, and every label inside the frame on a contact sheet.
+R53. Final audio: two-pass loudness to -14 LUFS with a -1 dB true-peak limit, AAC 192 kbps.
+R54. Remotion render: --gl=angle, concurrency 6, CRF 16 for the final, scale 2/3 for previews.
+
+## 7. Companion carousel and checklist (house rule)
+R55. Every reel gets a tips carousel of 8 slides: cover, stake, tips, recap, CTA, at 1080 by 1350, using the reel's real numbers and its comment keyword.
+R56. Carousel checks: text 4.5:1 and accents 3:1 against the background, the keyword checked against the slide width, tip body text at least 50 px, recap items capitalised, handle on every slide.
+R57. Checklist PDFs: titles must fit one line, and avoid emoji the PDF font cannot draw (write "Thank you!" instead).
