@@ -55,8 +55,8 @@ Load only the file for the platform the user is posting to:
 - Use a private work-style note only if the user has one; do not create one without asking.
 
 ## Ask before every update
-Nothing changes without the user's yes, every time. Before each of these, say what will change and wait for approval:
-- writing a line to `outcomes.md` or a file to `analytics/`
+Nothing changes without the user's yes, every time. One exception: the single `outcomes.md` line for a finished reel (REEL-WORKFLOW.md, Step 11) is logged automatically. Before each of these, say what will change and wait for approval:
+- writing any other line to `outcomes.md` or a file to `analytics/`
 - fetching analytics from any tool or site
 - adding, approving, retiring or applying a lesson (no auto-approval, whatever the confidence)
 - drafting or applying any change to a knowledge topic
@@ -71,5 +71,7 @@ Never write memory into the public skills repo.
 
 **Before each task:** read `lessons.md` and use only lines with `status: approved` for `[content-marketing]` or `[all]`.
 
-**After each task:** ask the user one short question: approved, changed or rejected, and why. Then show the line and, with the user's OK, append it to `outcomes.md`:
+**Reels:** logged once per reel, automatically, by workflow-orchestrator at Step 11. Do not log or ask per stage.
+
+**After any other task:** ask the user one short question: approved, changed or rejected, and why. Then show the line and, with the user's OK, append it to `outcomes.md`:
 `date | content-marketing | task | output (short) | feedback | why | post id (if published)`

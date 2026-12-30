@@ -11,12 +11,12 @@ Plans the stages, hands each stage to the right skill, stops at each approval ga
 Recommended: **Opus, high effort**. Tell the user they can switch to Sonnet (medium) for small edits to a finished output. Say this to the user before starting work that needs a different model, and wait for them to switch.
 
 ## Steps
-1. Read REEL-WORKFLOW.md in this skill folder first. For any reel it is the workflow: Steps 0 to 10, in order, one approval at a time. Do not write a script or build anything before Step 0 and Step 1 are approved.
+1. Read REEL-WORKFLOW.md in this skill folder first. For any reel it is the workflow: Steps 0 to 11, in order, one approval at a time (Step 11, the log line, runs automatically). Do not write a script or build anything before Step 0 and Step 1 are approved.
 2. Ask for the goal and what already exists (idea, script, footage). A topic is optional; if none is given, propose topics (Step 1).
 3. Lay out the stages (47): idea → script → direction → edit → publish → analysis, mapped onto the workflow steps, and show the list to the user.
 4. Run each stage with its skill; show the result and wait for the user's yes before the next. If that skill is not installed, do the stage yourself from the bundled cheat sheets, follow that skill's output format as best you can, and tell the user which skill would do it better.
 5. Approval gates: AI disclosure (67), boosting spend (71), anything posted or sent.
-6. After the task, record the outcome (see Memory).
+6. A reel is not finished until Step 11 (log the outcome) has run. For other work, record the outcome as Memory says.
 7. Tell the user when a stage needs a different model (see each skill's model line).
 
 ## Output
@@ -72,8 +72,8 @@ Load only the file for the platform the user is posting to:
 - Use a private work-style note only if the user has one; do not create one without asking.
 
 ## Ask before every update
-Nothing changes without the user's yes, every time. Before each of these, say what will change and wait for approval:
-- writing a line to `outcomes.md` or a file to `analytics/`
+Nothing changes without the user's yes, every time. One exception: the single `outcomes.md` line for a finished reel (REEL-WORKFLOW.md, Step 11) is logged automatically. Before each of these, say what will change and wait for approval:
+- writing any other line to `outcomes.md` or a file to `analytics/`
 - fetching analytics from any tool or site
 - adding, approving, retiring or applying a lesson (no auto-approval, whatever the confidence)
 - drafting or applying any change to a knowledge topic
@@ -88,7 +88,9 @@ Never write memory into the public skills repo.
 
 **Before each task:** read `lessons.md` and use only lines with `status: approved` for `[workflow-orchestrator]` or `[all]`.
 
-**After each task:** ask the user one short question: approved, changed or rejected, and why. Then show the line and, with the user's OK, append it to `outcomes.md`:
+**Reels:** logged once per reel, automatically, by workflow-orchestrator at Step 11. Do not log or ask per stage.
+
+**After any other task:** ask the user one short question: approved, changed or rejected, and why. Then show the line and, with the user's OK, append it to `outcomes.md`:
 `date | workflow-orchestrator | task | output (short) | feedback | why | post id (if published)`
 
 ## Analytics source (placeholder, not connected yet)

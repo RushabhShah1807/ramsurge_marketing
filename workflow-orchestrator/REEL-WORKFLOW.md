@@ -88,6 +88,31 @@ Step 9: Assemble and edit. Combine everything into one video and show it to me t
 
 Step 10: Final render, only after approval. Then the publish pack (only after my yes to post): video title with the main keyword, caption with the keyword and the AI question it answers, on-screen text and the cover frame with the keyword, 3 to 5 hashtags, and alt text for the cover. Use the content-publish and content-discovery skills.
 
+Step 11: Log the reel (automatic, every reel). As soon as the finished video or publish pack is delivered, add one line to the private outcomes log. Do not ask first and do not wait for posting: the user approved this standing step on 29 Dec 2026. It covers only this one line in `outcomes.md`; lessons, analytics and every other repo still need a yes.
+- Line format: `date | workflow-orchestrator | [content folder] length, style, topic (COMMENT KEYWORD) | output (short) | approved / changed / rejected | why | post id`
+- Feedback and why come from what the user said in this chat, in their words. `approved` = no changes asked, `changed` = they asked for changes. If they gave no reason, write `reason not recorded`. Never invent one. Post id is `-` until the reel is live.
+- One line per reel. Read the log first. If this reel is already there (a new version, or it now has a post id), put its exact current line in OLD so it is replaced, not repeated.
+- Run this in Bash with LINE filled in (OLD stays empty for a new reel):
+```bash
+(
+set -eo pipefail
+LINE=$(cat <<'EOF'
+PASTE THE NEW LINE HERE
+EOF
+)
+OLD=$(cat <<'EOF'
+EOF
+)
+P=repos/RushabhShah1807/ramsurge_memory/contents/outcomes.md
+SHA=$(gh api $P --jq .sha)
+LOG=$(gh api $P --jq .content | base64 -d)
+if [ -n "$OLD" ]; then LOG=$(printf '%s\n' "$LOG" | grep -vxF -- "$OLD"); fi
+gh api -X PUT $P -f message="Log reel outcome" -f sha="$SHA" -f content="$(printf '%s\n%s\n' "$LOG" "$LINE" | base64 | tr -d '\r\n')" --jq .commit.sha
+gh api $P --jq .content | base64 -d | grep -xF -- "$LINE"
+)
+```
+- The last command prints the saved line; tell the user it was logged and show it. If anything fails, say the reel was NOT logged and give the user the line. Never skip this silently.
+
 Style (apply to Steps 2 to 4 and 8):
 - Hook: open with a surprising line or situation within the first 3 seconds.
 - Structure: three beats (setup, escalation, twist or moral).
@@ -110,7 +135,7 @@ Rules: never spend credits or post anything without my explicit yes. Keep PDFs t
 - **Avatar:** Step 0 is always asked. Avatar only where the user says, a few seconds to 2 minutes per appearance.
 - **Voice:** the ElevenLabs prompt is one paragraph with inline emotion tags. Placeholder voice is used until the user approves credits.
 - **Length:** no fixed limit. Ask or state the default; never assume 30 seconds.
-- **Credits and posting:** never spend credits (ElevenLabs, HeyGen, any paid tool), post, send, publish or delete without an explicit yes.
+- **Credits and posting:** never spend credits (ElevenLabs, HeyGen, any paid tool), post, send, publish or delete without an explicit yes. The only exception is the Step 11 log line.
 - **Rendering:** render only when asked. Do not re-render a video the user is still discussing.
 - **Layouts the user asked for on one video** (for example no header, one window at a time) apply to that video only, not as a standing rule.
 - **Privacy:** never print API keys. Do not touch the user's earlier-dated content folders.
