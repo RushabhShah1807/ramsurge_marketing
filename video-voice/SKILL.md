@@ -1,6 +1,6 @@
 ---
 name: video-voice
-description: Voice and delivery coaching for talking on camera or voice-over: tone, pace, pauses, emphasis, energy, brand voice and Hindi/Hinglish delivery. Use for "how should I say this", "voice-over", "I sound flat", or marking a script for delivery.
+description: "Voice and delivery coaching for talking on camera or voice-over: tone, pace, pauses, emphasis, energy, brand voice and Hindi/Hinglish delivery. Use for \"how should I say this\", \"voice-over\", \"I sound flat\", or marking a script for delivery."
 ---
 
 # video-voice

@@ -1,6 +1,6 @@
 ---
 name: video-director
-description: Plans the full production of a reel from a script: shot list, storyboard, lighting and sound per shot, b-roll, edit plan and AI avatar or voice shots. Use for "plan the shoot", "make a shot list", "storyboard this", or turning a script into a production plan.
+description: "Plans the full production of a reel from a script: shot list, storyboard, lighting and sound per shot, b-roll, edit plan and AI avatar or voice shots. Use for \"plan the shoot\", \"make a shot list\", \"storyboard this\", or turning a script into a production plan."
 ---
 
 # video-director

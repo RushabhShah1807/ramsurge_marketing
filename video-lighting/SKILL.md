@@ -1,6 +1,6 @@
 ---
 name: video-lighting
-description: Lighting plans for reels and talking-head video: key, fill and back light, window light, budget lights, exposure, colour temperature and log footage. Use for "how do I light this", "my video looks dark/flat", or a lighting spec per shot.
+description: "Lighting plans for reels and talking-head video: key, fill and back light, window light, budget lights, exposure, colour temperature and log footage. Use for \"how do I light this\", \"my video looks dark/flat\", or a lighting spec per shot."
 ---
 
 # video-lighting

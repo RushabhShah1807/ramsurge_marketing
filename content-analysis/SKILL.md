@@ -1,6 +1,6 @@
 ---
 name: content-analysis
-description: Analyses reel and account performance: retention graphs, views, saves, shares, hook and CTA results, A/B tests, and learning patterns from past posts. Use for "why did this reel flop", "analyse my numbers", "what is working", or the weekly pattern review.
+description: "Analyses reel and account performance: retention graphs, views, saves, shares, hook and CTA results, A/B tests, and learning patterns from past posts. Use for \"why did this reel flop\", \"analyse my numbers\", \"what is working\", or the weekly pattern review."
 ---
 
 # content-analysis

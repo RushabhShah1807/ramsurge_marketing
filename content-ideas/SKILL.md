@@ -1,6 +1,6 @@
 ---
 name: content-ideas
-description: Generates reel and post ideas for a niche: topic lists, trend and festival hooks, series ideas and angles from past winners. Use for "give me ideas", "what should I post this week", or "I am out of ideas".
+description: "Generates reel and post ideas for a niche: topic lists, trend and festival hooks, series ideas and angles from past winners. Use for \"give me ideas\", \"what should I post this week\", or \"I am out of ideas\"."
 ---
 
 # content-ideas

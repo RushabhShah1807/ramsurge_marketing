@@ -1,6 +1,6 @@
 ---
 name: content-discovery
-description: Makes content findable: Instagram and AI search keywords, captions, hashtags, alt text, on-screen keywords and topic research. Use for "SEO for my reel", "write the caption", "keywords", "hashtags" or getting found in search and AI answers.
+description: "Makes content findable: Instagram and AI search keywords, captions, hashtags, alt text, on-screen keywords and topic research. Use for \"SEO for my reel\", \"write the caption\", \"keywords\", \"hashtags\" or getting found in search and AI answers."
 ---
 
 # content-discovery

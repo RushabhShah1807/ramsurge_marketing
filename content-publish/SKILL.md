@@ -1,6 +1,6 @@
 ---
 name: content-publish
-description: Gets a finished reel ready to post: caption, keywords, cover, alt text, disclosure tags, audio rights, cross-posting versions and posting checklist. Use for "ready to post", "publish checklist", "post this to YouTube Shorts too".
+description: "Gets a finished reel ready to post: caption, keywords, cover, alt text, disclosure tags, audio rights, cross-posting versions and posting checklist. Use for \"ready to post\", \"publish checklist\", \"post this to YouTube Shorts too\"."
 ---
 
 # content-publish

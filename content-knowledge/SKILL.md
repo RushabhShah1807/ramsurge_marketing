@@ -1,6 +1,6 @@
 ---
 name: content-knowledge
-description: Looks up any of the 77 reel and creator-business topics and answers with the exact rule numbers. Use when asked "what does the knowledge base say about X", which topic covers X, or for any reel, content or creator-business question no other skill covers.
+description: "Looks up any of the 77 reel and creator-business topics and answers with the exact rule numbers. Use when asked \"what does the knowledge base say about X\", which topic covers X, or for any reel, content or creator-business question no other skill covers."
 ---
 
 # content-knowledge

@@ -1,6 +1,6 @@
 ---
 name: content-tools
-description: Picks the right app or AI tool for a content job: editing apps, AI video, voice, avatar, caption and automation tools, with costs and limits. Use for "which app should I use", "best AI tool for X", "tool stack".
+description: "Picks the right app or AI tool for a content job: editing apps, AI video, voice, avatar, caption and automation tools, with costs and limits. Use for \"which app should I use\", \"best AI tool for X\", \"tool stack\"."
 ---
 
 # content-tools

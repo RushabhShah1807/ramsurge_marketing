@@ -1,6 +1,6 @@
 ---
 name: video-script
-description: Writes short-form video scripts (Instagram Reels, Shorts, TikTok) from a topic or raw idea: hooks, structure, spoken lines with on-screen text and visuals, CTA and caption. Use for "write a reel script", "give me hooks", "rewrite this script", or Hindi/Hinglish scripts.
+description: "Writes short-form video scripts (Instagram Reels, Shorts, TikTok) from a topic or raw idea: hooks, structure, spoken lines with on-screen text and visuals, CTA and caption. Use for \"write a reel script\", \"give me hooks\", \"rewrite this script\", or Hindi/Hinglish scripts."
 ---
 
 # video-script

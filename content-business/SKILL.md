@@ -1,6 +1,6 @@
 ---
 name: content-business
-description: Runs the creator or agency business: brand deals, rates, client delivery, digital products, pricing, proposals, contracts, team and selling in DMs. Use for "how much to charge", "brand deal", "write a proposal", "client contract", "sell my product".
+description: "Runs the creator or agency business: brand deals, rates, client delivery, digital products, pricing, proposals, contracts, team and selling in DMs. Use for \"how much to charge\", \"brand deal\", \"write a proposal\", \"client contract\", \"sell my product\"."
 ---
 
 # content-business

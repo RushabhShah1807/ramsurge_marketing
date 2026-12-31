@@ -1,6 +1,6 @@
 ---
 name: workflow-orchestrator
-description: Runs the whole reel pipeline end to end: idea, script, production plan, edit plan, publish pack and review, calling the right skill at each stage with approval gates. Use for "make a reel from start to finish", "run the full workflow", or multi-step content work.
+description: "Runs the whole reel pipeline end to end: idea, script, production plan, edit plan, publish pack and review, calling the right skill at each stage with approval gates. Use for \"make a reel from start to finish\", \"run the full workflow\", or multi-step content work."
 ---
 
 # workflow-orchestrator

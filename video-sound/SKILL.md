@@ -1,6 +1,6 @@
 ---
 name: video-sound
-description: Sound design for reels: sound effects, music choice, trending audio, audio hooks, mic capture and mix levels. Use for "add SFX", "what music", "audio sounds bad", or a sound plan for a script.
+description: "Sound design for reels: sound effects, music choice, trending audio, audio hooks, mic capture and mix levels. Use for \"add SFX\", \"what music\", \"audio sounds bad\", or a sound plan for a script."
 ---
 
 # video-sound

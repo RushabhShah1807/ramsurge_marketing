@@ -1,6 +1,6 @@
 ---
 name: content-marketing
-description: Marketing for a creator or small business: funnels, paid boosting, brand partnerships, product launches, CTAs and campaign plans. Use for "marketing plan", "should I boost this", "launch my product", "campaign".
+description: "Marketing for a creator or small business: funnels, paid boosting, brand partnerships, product launches, CTAs and campaign plans. Use for \"marketing plan\", \"should I boost this\", \"launch my product\", \"campaign\"."
 ---
 
 # content-marketing

@@ -1,6 +1,6 @@
 ---
 name: video-edit
-description: Edit plans and fixes for short-form video: pacing, cuts, transitions, captions, colour grade, text on screen and export. Use for "how should I edit this", "edit plan", "my reel feels slow", or caption and grade choices.
+description: "Edit plans and fixes for short-form video: pacing, cuts, transitions, captions, colour grade, text on screen and export. Use for \"how should I edit this\", \"edit plan\", \"my reel feels slow\", or caption and grade choices."
 ---
 
 # video-edit

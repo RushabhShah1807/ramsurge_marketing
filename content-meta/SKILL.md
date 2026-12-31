@@ -1,6 +1,6 @@
 ---
 name: content-meta
-description: Improves this skill set itself: writing and updating Claude skills, prompt design, and how the knowledge base and skills stay in sync. Use for "improve this skill", "write a new skill", "why did the skill do X".
+description: "Improves this skill set itself: writing and updating Claude skills, prompt design, and how the knowledge base and skills stay in sync. Use for \"improve this skill\", \"write a new skill\", \"why did the skill do X\"."
 ---
 
 # content-meta

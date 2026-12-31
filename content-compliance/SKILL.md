@@ -1,6 +1,6 @@
 ---
 name: content-compliance
-description: Checks content for legal and platform risks: paid partnership labels, AI disclosure, music rights, people on camera releases, ad rules and selling rules. Use for "is this allowed", "do I need to disclose", "can I use this song", "compliance check".
+description: "Checks content for legal and platform risks: paid partnership labels, AI disclosure, music rights, people on camera releases, ad rules and selling rules. Use for \"is this allowed\", \"do I need to disclose\", \"can I use this song\", \"compliance check\"."
 ---
 
 # content-compliance

@@ -1,6 +1,6 @@
 ---
 name: video-graphics
-description: Static graphics for short-form content: cover frames, thumbnails, on-screen text design, carousel slides and grid look. Use for "design the cover", "thumbnail text", "carousel design" or text styling on video.
+description: "Static graphics for short-form content: cover frames, thumbnails, on-screen text design, carousel slides and grid look. Use for \"design the cover\", \"thumbnail text\", \"carousel design\" or text styling on video."
 ---
 
 # video-graphics

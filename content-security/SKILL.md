@@ -1,6 +1,6 @@
 ---
 name: content-security
-description: Account security for creators and teams: 2FA, recovery, hacked account steps, scam DMs, team and client access without sharing passwords. Use for "my account got hacked", "secure my account", "give my editor access", "is this DM a scam".
+description: "Account security for creators and teams: 2FA, recovery, hacked account steps, scam DMs, team and client access without sharing passwords. Use for \"my account got hacked\", \"secure my account\", \"give my editor access\", \"is this DM a scam\"."
 ---
 
 # content-security

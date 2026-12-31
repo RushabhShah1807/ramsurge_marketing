@@ -1,6 +1,6 @@
 ---
 name: content-build
-description: Builds automations, AI agents and tools for a content business: DM automation, posting workflows, AI agent setups and Claude skills. Use for "automate my DMs", "build an agent", "set up a workflow", "make a skill".
+description: "Builds automations, AI agents and tools for a content business: DM automation, posting workflows, AI agent setups and Claude skills. Use for \"automate my DMs\", \"build an agent\", \"set up a workflow\", \"make a skill\"."
 ---
 
 # content-build

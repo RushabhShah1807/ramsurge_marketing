@@ -1,6 +1,6 @@
 ---
 name: content-strategy
-description: Content strategy and planning: content pillars, funnel, posting cadence, 90-day plans, growth plans and what to stop or test. Use for "content strategy", "plan my next month", "content pillars", "what should I post" at plan level.
+description: "Content strategy and planning: content pillars, funnel, posting cadence, 90-day plans, growth plans and what to stop or test. Use for \"content strategy\", \"plan my next month\", \"content pillars\", \"what should I post\" at plan level."
 ---
 
 # content-strategy

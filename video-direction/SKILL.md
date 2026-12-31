@@ -1,6 +1,6 @@
 ---
 name: video-direction
-description: On-set direction for filming yourself or others: framing, camera angles, movement, eyeline, performance notes and in-camera transitions. Use for "how should I film this", "direct this shot", "what angle", or fixing how a shot looks.
+description: "On-set direction for filming yourself or others: framing, camera angles, movement, eyeline, performance notes and in-camera transitions. Use for \"how should I film this\", \"direct this shot\", \"what angle\", or fixing how a shot looks."
 ---
 
 # video-direction

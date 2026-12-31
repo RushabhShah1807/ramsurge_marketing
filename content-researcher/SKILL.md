@@ -1,6 +1,6 @@
 ---
 name: content-researcher
-description: Researches the web to update or extend the reel knowledge base: checks a rule against official sources, adds a new finding, or drafts a new topic. Use when a rule may be out of date, a lesson contradicts a topic, or the user asks to research or add something to the knowledge base.
+description: "Researches the web to update or extend the reel knowledge base: checks a rule against official sources, adds a new finding, or drafts a new topic. Use when a rule may be out of date, a lesson contradicts a topic, or the user asks to research or add something to the knowledge base."
 ---
 
 # content-researcher

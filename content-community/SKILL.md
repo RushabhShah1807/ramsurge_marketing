@@ -1,6 +1,6 @@
 ---
 name: content-community
-description: Community and engagement: replying to comments, moderating, broadcast channels, collabs, building superfans and handling negative comments. Use for "reply to this comment", "moderation rules", "grow engagement", "collab plan".
+description: "Community and engagement: replying to comments, moderating, broadcast channels, collabs, building superfans and handling negative comments. Use for \"reply to this comment\", \"moderation rules\", \"grow engagement\", \"collab plan\"."
 ---
 
 # content-community

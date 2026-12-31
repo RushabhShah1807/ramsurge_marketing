@@ -1,6 +1,6 @@
 ---
 name: content-leads
-description: Finds and converts clients for a content agency or freelancer: lead lists, personalised outreach, DM and call scripts, follow-ups and pipeline. Use for "find clients", "cold outreach", "DM script", "discovery call".
+description: "Finds and converts clients for a content agency or freelancer: lead lists, personalised outreach, DM and call scripts, follow-ups and pipeline. Use for \"find clients\", \"cold outreach\", \"DM script\", \"discovery call\"."
 ---
 
 # content-leads

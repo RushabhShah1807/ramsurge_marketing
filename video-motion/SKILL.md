@@ -1,6 +1,6 @@
 ---
 name: video-motion
-description: Motion graphics and animated text for reels: kinetic type, animated callouts, transitions, motion timing and style. Use for "animate this", "motion graphics", "animated captions" or planning motion shots.
+description: "Motion graphics and animated text for reels: kinetic type, animated callouts, transitions, motion timing and style. Use for \"animate this\", \"motion graphics\", \"animated captions\" or planning motion shots."
 ---
 
 # video-motion

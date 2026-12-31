@@ -1,6 +1,6 @@
 ---
 name: content-formats
-description: Chooses the right content format for an idea: talking head, skit, b-roll voice-over, interview, carousel, stories, live or series. Use for "which format", "should this be a carousel or reel", or format ideas for a topic.
+description: "Chooses the right content format for an idea: talking head, skit, b-roll voice-over, interview, carousel, stories, live or series. Use for \"which format\", \"should this be a carousel or reel\", or format ideas for a topic."
 ---
 
 # content-formats
