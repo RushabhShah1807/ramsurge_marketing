@@ -62,7 +62,7 @@ R41. Source note (removed).
 ## Expert depth (researched 2026-12-05)
 
 ### Where persuasion becomes illegal in the US (primary, checked 2026-12-05)
-R42. Fake reviews (FTC final rule, announced 14 August 2024): bans fake or false reviews and testimonials, including AI-generated ones; paying for reviews conditioned on positive or negative sentiment; undisclosed reviews from insiders; company-controlled "independent" review sites; suppressing negative reviews by threats; and buying or selling fake followers or views to misrepresent influence for commercial purposes. The FTC can seek civil penalties from knowing violators.
+R42. Fake reviews (FTC final rule, announced 14 August 2024): bans fake or false reviews and testimonials, including AI-generated ones; paying for reviews conditioned on positive or negative sentiment; undisclosed reviews from insiders; company-controlled "independent" review sites; suppressing negative reviews by threats; and buying or selling fake followers or views to misrepresent influence for commercial purposes. The FTC can seek civil penalties from knowing violators. The rule took effect on 21 October 2024 and is still in force in 2026; the separate click-to-cancel rule was struck down in July 2025, and ROSCA still governs subscriptions.
 R43. Dark patterns (FTC staff report "Bringing Dark Patterns to Light", September 2022): four common tactics.
 R44. Misleading consumers and disguising ads, including countdown timers that suggest a time limit when the offer isn't actually time-limited.
 R45. Making it hard to cancel subscriptions or charges.

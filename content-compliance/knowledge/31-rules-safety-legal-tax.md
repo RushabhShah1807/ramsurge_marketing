@@ -68,7 +68,7 @@ R43. Critical: The thresholds and rules change; check them with a chartered acco
 ## Expert depth (researched 2026-12-05)
 
 ### India: TDS on gifts and free products (primary, checked 2026-12-05)
-R44. CBDT Circular No. 12 of 2022 explains Section 194R: a business giving a benefit or perquisite deducts TDS at 10% when the total value in the year exceeds ₹20,000.
+R44. CBDT Circular No. 12 of 2022 explains Section 194R: a business giving a benefit or perquisite deducts TDS at 10% when the total value in the year exceeds ₹20,000. From 1 April 2026 the same rule is s.393(1) Table Sl. 8(iv) of the Income-tax Act, 2025, with the rate and threshold unchanged (Income Tax Department TDS brochure, October 2026, primary).
 R45. For social media influencers, the circular says a product (car, mobile, outfit, cosmetics and so on) that is returned to the company after use for the service is not a benefit. If the influencer keeps it, it is a benefit and TDS applies.
 R46. Keep a record of every product kept, its value, and whether TDS was deducted; it shows in your AIS and Form 26AS.
 R47. India's new Income-tax Act, 2025 replaces the 1961 Act and may renumber these sections; check current numbering with a CA (not verified in this pass).

@@ -7,7 +7,7 @@ Full guide: knowledge/23-growth-playbook-90-days.md (rules R1–R87)
 
 ## How a reel is distributed
 - First to a slice of followers + a non-follower test group with matching interests; watch, rewatch, share, save, follow → bigger waves. [R3]
-- (Primary, Mosseri, "Instagram Ranking Explained", 31 May 2023) Top predictions: reshare, watch to the end, like, go to audio page. Signals roughly in order: viewer activity, history with you, reel info (audio, visuals, popularity), info about you. Low-resolution, watermarked, muted, bordered, mostly-text, already-posted reels shown less (topic 09). [R5–R7, R83]
+- (Primary, Mosseri, "Instagram Ranking Explained", 31 May 2023) Top predictions: reshare, watch to the end, like, go to audio page. Signals roughly in order: viewer activity, history with you, reel info (audio, visuals, popularity), info about you. Low-resolution, watermarked, muted, bordered, mostly-text, already-posted reels shown less (topic 09). Update (Mosseri, January 2025): top three = watch time, likes, sends (likes weigh more with followers, sends with non-followers; watch time vs same-length reels). [R5–R7, R83]
 - (Primary, creators.instagram.com 2025) Signals incl. "watch time, retention, shares, likes, and comments"; new reel → small non-follower group → wider by engagement, not follower count. [R8, R9]
 - Compare rates per reach, not totals; watch non-follower (unconnected) vs follower (connected) reach: growth comes from non-followers. Design for a stranger's curiosity; first frame matches the promise. [R11, R76–R78]
 - Fix order: skip rate (hook) → shares + saves (net-new, non-obvious, tactical) → likes (relatability, emotion) → follows (series, reason to return). [R12]

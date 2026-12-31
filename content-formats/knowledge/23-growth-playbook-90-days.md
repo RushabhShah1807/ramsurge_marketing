@@ -7,7 +7,7 @@ R2. Realistic note: this pace needs volume, speed and 2–4 breakout reels; trea
 ### A. How Instagram distributes a reel (know the game)
 R3. A new reel is first shown to a slice of your followers and to a test group of non-followers with matching interests. If they watch, rewatch, share, save and follow, it's pushed to bigger audiences in waves.
 R4. What Instagram says ranks reels (primary):
-R5. The most important predictions are how likely someone is to reshare a reel, watch it all the way through, like it, and go to the audio page.
+R5. The most important predictions are how likely someone is to reshare a reel, watch it all the way through, like it, and go to the audio page. Update (Adam Mosseri, January 2025, primary): the top three signals are watch time, likes and sends; likes weigh a little more with followers, sends with non-followers, and watch time is compared with reels of the same length.
 R6. The top signals, roughly in order, are the viewer's activity, their history with you, information about the reel (audio, visuals, popularity), then information about you.
 R7. Low-resolution, watermarked, muted, bordered, mostly-text or already-posted reels are shown less.Source: Adam Mosseri, "Instagram Ranking Explained" (about.instagram.com, 31 May 2023), checked 2026-12-05, primary.
 R8. Instagram's 2025 creators post adds that signals include "watch time, retention, shares, likes, and comments".

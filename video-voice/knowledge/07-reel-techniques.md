@@ -95,7 +95,7 @@ R64. Critical: Remove a technique and watch the retention graph: if people stay 
 ## Expert depth (researched 2026-12-05)
 
 ### What Instagram ranks reels on (primary, checked 2026-12-05)
-R65. Instagram says its most important predictions for reels are how likely you are to reshare a reel, watch it all the way through, like it, and go to the audio page.
+R65. Instagram says its most important predictions for reels are how likely you are to reshare a reel, watch it all the way through, like it, and go to the audio page. Update (Adam Mosseri, January 2025, primary): the top three signals are watch time, likes and sends; likes weigh a little more with followers, sends with non-followers, and watch time is compared with reels of the same length.
 R66. That is why every technique in this guide serves completion and shares: a hook that keeps people, pacing that holds them, and an ending worth sending.
 R67. The rule "something must change every 2 to 3 seconds" (section A) is a creator rule, not an Instagram one. Use it as a check on dead air, not as a law.
 

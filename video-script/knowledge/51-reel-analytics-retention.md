@@ -18,10 +18,10 @@ R12. The fix is the same: find the second where people leave, then change that p
 R13. Use the steps in this order: (1) check the first 3 seconds for skips; (2) find the biggest drop in the middle; (3) check whether people reached the end; (4) only then judge the topic.
 
 ## 3. What Instagram says it ranks on (primary)
-R14. For reels, Instagram's most important predictions are how likely you are to reshare, watch to the end, like, and open the audio page (Adam Mosseri, "Instagram Ranking Explained" (about.instagram.com, 31 May 2023), checked 2026-12-05, primary).
-R15. Its 2025 creators post lists watch time, retention, shares, likes and comments as signals, and tells creators to watch View Rate, the share who keep watching past 3 seconds (Instagram, "Helping creators of all sizes break through" (creators.instagram.com, 2025), checked 2026-12-05, primary).
+R14. For reels, Instagram's most important predictions are how likely you are to reshare, watch to the end, like, and open the audio page (Adam Mosseri, "Instagram Ranking Explained" (about.instagram.com, 31 May 2023), checked 2026-12-05, primary). Update (Adam Mosseri, January 2025, primary): the top three signals are watch time, likes and sends; likes weigh a little more with followers, sends with non-followers, and watch time is compared with reels of the same length.
+R15. Its 2025 creators post lists watch time, retention, shares, likes and comments as signals, and tells creators to watch View Rate, the share who keep watching past 3 seconds (Instagram, "Helping creators of all sizes break through" (creators.instagram.com, 2025), checked 2026-12-05, primary). Since 2025 Insights show skip rate in its place: the share of views that swipe away in the first 3 seconds, next to a retention chart (Meta developer docs; Instagram's creators account, August 2025, primary).
 R16. The January 2025 Mosseri video often quoted as "watch time, likes, sends" matches this, but we only have it through reports.
-R17. Instagram gives no official target for retention or View Rate.
+R17. Instagram gives no official target for retention or View Rate. Skip rate, its 2025 replacement, has no official target either.
 R18. Any figure such as "60% retention past 3 seconds" is a blog claim, not an Instagram rule.
 
 ## 4. Caution: a single reel is noise

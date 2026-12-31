@@ -40,7 +40,7 @@ Full guide: knowledge/75-pricing-proposals-contracts.md (rules R1–R38)
 - Paid partnerships labelled (topic 29). [R29]
 
 ## Getting paid in India (primary, checked 2026-12-05)
-- MSMED Act: buyer pays micro/small supplier by the agreed date, max 45 days after acceptance; late = compound interest, monthly rests, three times the RBI bank rate (Section 16; Ministry of MSME RAMP note "Delayed Payments to MSEs"). [R30]
+- MSMED Act: buyer pays micro/small supplier by the written agreed date, max 45 days after acceptance, 15 days with no written agreement (Section 15); late = compound interest, monthly rests, three times the RBI bank rate (Section 16; Ministry of MSME RAMP note "Delayed Payments to MSEs"). [R30]
 - Only Udyam-registered micro/small enterprises in manufacturing or services; trading-only (NIC 45–47) excluded. [R31]
 - File on MSME Samadhaan → state Micro and Small Enterprise Facilitation Council (samadhaan.msme.gov.in). [R32]
 - Practice: Udyam registration for an agency business; Udyam number + "payment due within X days (max 45)" on every invoice; mention the Act politely before escalating (most pay once aware). [R33–R36]

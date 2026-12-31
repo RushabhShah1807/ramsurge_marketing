@@ -89,7 +89,7 @@ R55. Source note (removed).
 
 ### Instagram's own account of how reels are ranked (primary, checked 2026-12-05)
 R56. Most reels people see come from accounts they do not follow. Instagram first gathers candidate reels, then orders them by predicted interest.
-R57. The most important predictions: will the viewer reshare it, watch it to the end, like it, and open the audio page.
+R57. The most important predictions: will the viewer reshare it, watch it to the end, like it, and open the audio page. Update (Adam Mosseri, January 2025, primary): the top three signals are watch time, likes and sends; likes weigh a little more with followers, sends with non-followers, and watch time is compared with reels of the same length.
 R58. Signals used: the viewer's recent activity, their history with the creator, information about the reel (audio, visuals, popularity) and about the creator.
 R59. Instagram shows fewer reels that are low-resolution, watermarked, muted, bordered, mostly text, or already posted on Instagram.
 

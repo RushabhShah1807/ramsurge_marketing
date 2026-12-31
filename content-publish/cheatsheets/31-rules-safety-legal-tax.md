@@ -22,7 +22,7 @@ Full guide: knowledge/31-rules-safety-legal-tax.md (rules R1–R51)
 - Barter/free products (TDS on benefits): perquisite threshold (~₹20,000 a year); record value. [R11]
 - Advance tax (quarterly) if liability above threshold after TDS; late = interest. [R12]
 - Real income = fee − agency commission − TDS − GST (if charged) − gear, travel, software; plan from 6-month average. [R13]
-- Section 194R (CBDT Circular No. 12 of 2022): TDS at 10% when yearly benefit value exceeds ₹20,000; products returned after use (car, mobile, outfit, cosmetics) aren't a benefit, kept = benefit + TDS; record each kept product, value, TDS (shows in AIS/Form 26AS). [R44–R46]
+- Section 194R (CBDT Circular No. 12 of 2022): TDS at 10% when yearly benefit value exceeds ₹20,000; products returned after use (car, mobile, outfit, cosmetics) aren't a benefit, kept = benefit + TDS; record each kept product, value, TDS (shows in AIS/Form 26AS). From 1 April 2026: s.393(1) Table Sl. 8(iv), Income-tax Act 2025, same rate and threshold. [R44–R46]
 - Income-tax Act, 2025 replaces the 1961 Act, may renumber sections (not verified; ask CA). Captions mention a new ITR code for creators, presumptive sections 44AD and 44ADA, GST + TDS questions: verify with an accountant. [R39, R47]
 
 ## GST

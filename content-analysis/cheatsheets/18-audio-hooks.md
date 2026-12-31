@@ -6,7 +6,7 @@ Keeps templates and examples in full (video-script uses them).
 ## What an audio hook is
 - Everything heard in the first 1–3 seconds: first spoken line + delivery, first SFX, music/trending audio setting the mood. [R2]
 - Primacy effect: first impression colours the whole video; first line + sound set the feeling. [R3, R38]
-- Instagram (primary, creators.instagram.com, 2025): "a compelling hook in the first 3 seconds that compels people to stick around"; watch View Rate (share still watching after the first 3 seconds). Practice: not bait; set clear expectations, text where possible, test hook types. [R4]
+- Instagram (primary, creators.instagram.com, 2025): "a compelling hook in the first 3 seconds that compels people to stick around"; watch View Rate (share still watching after the first 3 seconds). Practice: not bait; set clear expectations, text where possible, test hook types. Since 2025: skip rate (share of views swiped away in the first 3 seconds) + retention chart replace it. [R4]
 - (Primary) Muted reels shown less; opening the audio page is a key prediction: audio helps discovery. [R42]
 
 ## Verbal hook

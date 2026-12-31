@@ -40,7 +40,7 @@ R28. Likeness and releases: the client supplies releases for their staff and cus
 R29. Disclosure: paid partnerships are labelled (topic 29).
 
 ## 4. Getting paid: rules that protect small suppliers in India (primary)
-R30. Under the MSMED Act, a buyer must pay a micro or small enterprise supplier by the agreed date, and at most within 45 days of accepting the goods or service. If they pay late, they owe compound interest with monthly rests at three times the RBI bank rate (Section 16). Ministry of MSME RAMP note "Delayed Payments to MSEs" (primary, checked 2026-12-05).
+R30. Under the MSMED Act, a buyer must pay a micro or small enterprise supplier by the date agreed in writing, never more than 45 days after accepting the goods or service, or within 15 days if there is no written agreement (Section 15). If they pay late, they owe compound interest with monthly rests at three times the RBI bank rate (Section 16). Ministry of MSME RAMP note "Delayed Payments to MSEs" (primary, checked 2026-12-05).
 R31. Only micro and small enterprises registered for manufacturing or service activity under Udyam can use this. Trading-only registrations (NIC 45–47) can't. Same note (primary, checked 2026-12-05).
 R32. Claims are filed online on the MSME Samadhaan portal, which routes them to your state's Micro and Small Enterprise Facilitation Council (samadhaan.msme.gov.in, primary, checked 2026-12-05).
 R33. Practice:

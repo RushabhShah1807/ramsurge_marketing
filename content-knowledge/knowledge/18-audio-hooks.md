@@ -6,7 +6,7 @@ R1. Learned from 35 reels (English + Hindi), including advice from Instagram's h
 ### A. What an audio hook is
 R2. Everything the viewer hears in the first 1–3 seconds: your first spoken line and how you deliver it, the first sound effect, and the music/trending audio that sets the mood before anyone reads a word.
 R3. Primacy effect: people give the most weight to what they see and hear first, and that first impression colors the whole video.
-R4. What Instagram says (primary): start with "a compelling hook in the first 3 seconds that compels people to stick around", and watch View Rate in Insights, the share of people who keep watching after the first 3 seconds (Instagram, "Helping creators of all sizes break through" (creators.instagram.com, 2025), checked 2026-12-05, primary). Practice: the hook doesn't have to be bait; set clear expectations, with text where possible, and test hook types.
+R4. What Instagram says (primary): start with "a compelling hook in the first 3 seconds that compels people to stick around", and watch View Rate in Insights, the share of people who keep watching after the first 3 seconds (Instagram, "Helping creators of all sizes break through" (creators.instagram.com, 2025), checked 2026-12-05, primary). Practice: the hook doesn't have to be bait; set clear expectations, with text where possible, and test hook types. Since 2025 Insights show skip rate in its place: the share of views that swipe away in the first 3 seconds, next to a retention chart (Meta developer docs; Instagram's creators account, August 2025, primary).
 
 ### B. The verbal hook (spoken first line)
 R5. Triple hook method: (1) context, the topic stated instantly in audio + text + visual; (2) a scroll-stopping contrast or interjection; (3) a payoff promise.

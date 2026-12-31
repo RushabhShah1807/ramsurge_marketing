@@ -44,7 +44,7 @@ Full guide: knowledge/20-persuasion-psychology.md (rules R1–R51)
 - Hook: curiosity gap, loss aversion, pattern interrupt. Middle: storytelling, social proof, authority, open loops. Offer: anchoring, decoy, framing, free effect, scarcity (real only). CTA: foot-in-the-door, reciprocity, commitment. [R31–R34]
 
 ## US law (FTC, primary)
-- FTC fake reviews rule (14 August 2024): bans fake/false reviews + testimonials incl. AI-generated; paying for sentiment-conditioned reviews; undisclosed insider reviews; company-controlled "independent" review sites; suppressing negative reviews by threats; buying/selling fake followers or views for commercial influence; civil penalties for knowing violators. [R42]
+- FTC fake reviews rule (14 August 2024): bans fake/false reviews + testimonials incl. AI-generated; paying for sentiment-conditioned reviews; undisclosed insider reviews; company-controlled "independent" review sites; suppressing negative reviews by threats; buying/selling fake followers or views for commercial influence; civil penalties for knowing violators. In force since 21 October 2024, still in 2026; click-to-cancel rule struck down July 2025, ROSCA still applies. [R42]
 - FTC dark patterns ("Bringing Dark Patterns to Light", September 2022; press release 15 September 2022): four tactics: misleading/disguised ads incl. countdown timers implying a false time limit; hard-to-cancel subscriptions/charges; buried key terms + junk fees; tricking people into sharing data. [R43–R47]
 
 ## Context only (not rules)

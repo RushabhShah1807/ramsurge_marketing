@@ -63,7 +63,7 @@ Full guide: knowledge/07-reel-techniques.md (rules R1–R71)
 
 ## Critical + Instagram ranking (primary)
 - Remove a technique and watch retention: no change = decoration. Review the retention graph after posting; fix the second people leave (topic 51). [R64, R71]
-- Instagram's top reel predictions: likelihood to reshare, watch to the end, like, go to the audio page → techniques serve completion + shares (hook, pacing, an ending worth sending). [R65, R66]
+- Instagram's top reel predictions: likelihood to reshare, watch to the end, like, go to the audio page → techniques serve completion + shares (hook, pacing, an ending worth sending). Update (Mosseri, January 2025): top three = watch time, likes, sends (likes weigh more with followers, sends with non-followers; watch time vs same-length reels). [R65, R66]
 
 ## Context only (not rules)
 R1

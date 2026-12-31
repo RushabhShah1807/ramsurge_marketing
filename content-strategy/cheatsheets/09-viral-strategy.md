@@ -6,7 +6,7 @@ Full guide: knowledge/09-viral-strategy.md (rules R1–R65)
 - Settings "hacks" marked as claims where Instagram hasn't confirmed. [R2]
 - Top non-follower signals: watch time (to the end, rewatches), sends/shares per reach (strongest for new audiences), likes per reach; saves and comments help. Instagram pushes what keeps people on the app: earn watch time + shares. [R3, R4]
 - Track rates: save rate >~2–5% of reach, share rate >~2–4%; likes vs shares balanced (50K likes + 40K shares = outlier; 50K + 3K = not). Creator figures, not Instagram rules: set own baseline. [R5, R53]
-- (Primary) Most reels seen are from non-followed accounts; candidates gathered then ranked by predicted interest; top predictions: reshare, watch to end, like, open audio page; signals: viewer activity, history with creator, reel info (audio, visuals, popularity), creator info. [R56–R58]
+- (Primary) Most reels seen are from non-followed accounts; candidates gathered then ranked by predicted interest; top predictions: reshare, watch to end, like, open audio page; signals: viewer activity, history with creator, reel info (audio, visuals, popularity), creator info. Update (Mosseri, January 2025): top three = watch time, likes, sends (likes weigh more with followers, sends with non-followers; watch time vs same-length reels). [R56–R58]
 - Fewer reels shown if low-resolution, watermarked, muted, bordered, mostly text, or already posted on Instagram. [R59]
 - Not recommended: unoriginal "largely repurposed ... with only minor, immaterial edits", long unrelated captions, coordinated comment networks (pods), fact-checked false, undisclosed photorealistic AI. [R60, R61]
 - Reels must be 3 minutes or less to be recommended; Remix rather than repost (undated post: check app). [R62]

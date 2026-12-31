@@ -15,10 +15,10 @@ Full guide: knowledge/51-reel-analytics-retention.md (rules R1–R30)
 - Order: (1) first 3 seconds for skips; (2) biggest middle drop; (3) reached the end?; (4) only then judge the topic. [R13]
 
 ## What Instagram ranks on (primary)
-- Reels: likelihood to reshare, watch to end, like, open audio page (Adam Mosseri, "Instagram Ranking Explained", about.instagram.com, 31 May 2023). [R14]
-- 2025 creators post: watch time, retention, shares, likes, comments; watch View Rate = share watching past 3 seconds (creators.instagram.com, 2025). [R15]
+- Reels: likelihood to reshare, watch to end, like, open audio page (Adam Mosseri, "Instagram Ranking Explained", about.instagram.com, 31 May 2023). Update (Mosseri, January 2025): top three = watch time, likes, sends (likes weigh more with followers, sends with non-followers; watch time vs same-length reels). [R14]
+- 2025 creators post: watch time, retention, shares, likes, comments; watch View Rate = share watching past 3 seconds (creators.instagram.com, 2025). Since 2025: skip rate (share of views swiped away in the first 3 seconds) + retention chart replace it. [R15]
 - January 2025 Mosseri video "watch time, likes, sends" matches, via reports only. [R16]
-- No official retention/View Rate target; "60% retention past 3 seconds" = blog claim. [R17, R18]
+- No official retention/View Rate target; "60% retention past 3 seconds" = blog claim. Skip rate (2025): no target either. [R17, R18]
 
 ## Single reel = noise
 - Views depend on account size, first-push audience, day; compare same account over time, not vs another account's viral reel. [R19, R20]
