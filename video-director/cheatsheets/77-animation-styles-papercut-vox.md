@@ -1,6 +1,6 @@
 # 77 Animation Styles, Paper Cut and Vox Production — cheat sheet
 Summary: Pick one animation style and get the owner's yes before building, offer the liked list first, build paper cut and Vox looks to the skill specs, show every real statistic as a Vox scene with its source, and pass the contrast, hook, caption and folder checks.
-Full guide: knowledge/77-animation-styles-papercut-vox.md (rules R1–R57)
+Full guide: knowledge/77-animation-styles-papercut-vox.md (rules R1–R69)
 
 ## Ground rules
 - Facts marked skill come from the installed animation-style-picker, papercut-explainer and vox skills; house rule = the owner's decision; creator claim = a studied reel's idea, not checked. [R2]
@@ -75,3 +75,19 @@ R1, R3
 - 8-slide tips carousel per reel (cover, stake, tips, recap, CTA), 1080 by 1350, real numbers, the comment keyword. [R55]
 - Checks: text 4.5:1, accents 3:1, keyword vs slide width, tip body at least 50 px, recap capitalised, handle on every slide. [R56]
 - Checklist PDFs: one-line titles; no emoji the font cannot draw ("Thank you!"). [R57]
+
+## More looks the owner likes (30 Dec 2026)
+- Source: seven reference posts, measured from the files (30 Dec 2026); examples, not proof; music and sound not analysed. [R58]
+- Big-head photo collage: real photo, enlarged head, sticker edge; a new paper world and visual joke per phrase, about 2.5 seconds each; one object every 0.3 to 0.5 seconds. [R59]
+- Big-head cut-out on full sets: one brand colour, one giant word behind the head, scenes joined by a vertical camera move or lift doors. [R60]
+- Big-head looks need the owner's own photos or a person who agreed. [R61]
+- Thick-outline cartoon parable: one still drawing per shot, slow drift, about 2.5 seconds; same outfit throughout; fixed title bar; 3-word captions, spoken word yellow; same problem to 4 people, one explaining image, the moral. [R62]
+- Talking head with archive: open on a wall of footage and a contrarian line; cuts every 0.5 to 0.7 seconds for the first 7 seconds, then slower; 1 to 2 word captions in a red tag; check each clip's licence. [R63]
+- Black and gold interface: near-black, one gold accent, captions grey to white, count-ups, tabs, mock comment box for the CTA; all code. [R64]
+- Narration: third person, named person, conflict in the first sentence, plot twist, dry humour, callback ending; the two examples ran about 160 and 206 words per minute. [R65]
+
+## Skills added on 30 Dec 2026
+- papercut: vertical torn-paper documentaries, photo cut-outs, maps; its music is CC BY 4.0, so copy CREDITS.txt into the caption. [R66]
+- vox-style-suite: atlas map, paper wall, warm desk; keep the project in a short folder path. [R67]
+- clay-doc: Blender clay films, 16:9 only, not vertical without reframing. [R68]
+- Free Kokoro voice (English, Hindi) for drafts and timing; the final voice stays the owner's own (R37) unless they say otherwise. [R69]

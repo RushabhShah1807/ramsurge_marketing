@@ -72,3 +72,19 @@ R54. Remotion render: --gl=angle, concurrency 6, CRF 16 for the final, scale 2/3
 R55. Every reel gets a tips carousel of 8 slides: cover, stake, tips, recap, CTA, at 1080 by 1350, using the reel's real numbers and its comment keyword.
 R56. Carousel checks: text 4.5:1 and accents 3:1 against the background, the keyword checked against the slide width, tip body text at least 50 px, recap items capitalised, handle on every slide.
 R57. Checklist PDFs: titles must fit one line, and avoid emoji the PDF font cannot draw (write "Thank you!" instead).
+
+## 8. More looks the owner likes (30 Dec 2026)
+R58. Measured from seven reference posts: length, cuts and words come from the files, the rest from frames and transcripts. Music and sound effects were not analysed. The results are examples, not proof that a style works.
+R59. Big-head photo collage: a real photo of the person with an enlarged head on a small body and a thin sticker edge. Every phrase gets its own paper world and a literal visual joke, about 2.5 seconds each; one object enters every 0.3 to 0.5 seconds.
+R60. Big-head cut-out on full sets: one brand colour, one giant word behind the head with small words around it, and scenes joined by a vertical camera move or closing lift doors.
+R61. Big-head looks need the owner's own photos or a person who agreed to be shown.
+R62. Thick-outline cartoon parable: one still drawing per shot with a slow drift, about 2.5 seconds each, the hero in the same outfit in every scene, a fixed title bar on top and 3-word captions with the spoken word in yellow. Story shape: the same problem taken to 4 people, one image that explains it, then the moral.
+R63. Talking head with archive footage: open on a wall of footage and a contrarian line, cut every 0.5 to 0.7 seconds for the first 7 seconds, then slow down; 1 to 2 word captions in a solid red tag. Check the licence of every clip.
+R64. Black and gold interface: near-black with one gold accent, captions that turn from grey to white, count-up numbers, numbered tabs and a mock comment box for the CTA. It can be built fully in code.
+R65. Narration: third person about a named person, the conflict in the first sentence, a marked plot twist, dry humour, and a last line that calls back to the first. The two story reels ran at about 160 and 206 words per minute.
+
+## 9. Skills added on 30 Dec 2026 (tested on the owner's PC)
+R66. papercut: vertical torn-paper documentaries with public-domain photos, person cut-outs, maps and paper sounds. Its built-in music is CC BY 4.0, so copy the credit from CREDITS.txt into the caption.
+R67. vox-style-suite: three looks, atlas map, paper wall and warm desk. Keep the project in a short folder path, because long Windows paths stop the renderer.
+R68. clay-doc: clay films in Blender, 16:9 only, so not for a vertical reel without reframing.
+R69. The free Kokoro voice speaks English and Hindi. Use it for drafts and timing; the final voice stays the owner's own (R37) unless the owner says otherwise.
